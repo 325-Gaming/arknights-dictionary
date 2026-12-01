@@ -5413,6 +5413,30 @@
             "si1"
         ]
     },
+    "罗兰": {
+        "id": "char_4240_roland",
+        "code_name": "罗兰",
+        "code_name_en": "Roland",
+        "code_name_jp": "罗兰",
+        "job": "狙击",
+        "sub_job": "阵地射手",
+        "position": "远",
+        "rarity": 5,
+        "tag": [
+            "输出",
+            "召唤"
+        ],
+        "is_recruit": false,
+        "birthday": {
+            "is_undefined": "",
+            "month": 4,
+            "day": 1
+        },
+        "pinyin": [
+            "luo2",
+            "lan2"
+        ]
+    },
     "杰西卡": {
         "id": "char_235_jesica",
         "code_name": "杰西卡",
@@ -6322,6 +6346,31 @@
         "pinyin": [
             "miu4",
             "yin1"
+        ]
+    },
+    "莫菲丝": {
+        "id": "char_4152_morphs",
+        "code_name": "莫菲丝",
+        "code_name_en": "Morpheus",
+        "code_name_jp": "莫菲丝",
+        "job": "术师",
+        "sub_job": "塑灵术师",
+        "position": "远",
+        "rarity": 6,
+        "tag": [
+            "召唤",
+            "群攻"
+        ],
+        "is_recruit": false,
+        "birthday": {
+            "is_undefined": "",
+            "month": 4,
+            "day": 4
+        },
+        "pinyin": [
+            "mo4",
+            "fei1",
+            "si1"
         ]
     },
     "阿米娅": {
@@ -7982,6 +8031,30 @@
         "pinyin": [
             "wu1",
             "jiu1"
+        ]
+    },
+    "初旬": {
+        "id": "char_4241_renatu",
+        "code_name": "初旬",
+        "code_name_en": "Renature",
+        "code_name_jp": "初旬",
+        "job": "医疗",
+        "sub_job": "咒愈师",
+        "position": "远",
+        "rarity": 5,
+        "tag": [
+            "治疗",
+            "输出"
+        ],
+        "is_recruit": false,
+        "birthday": {
+            "is_undefined": "",
+            "month": 2,
+            "day": 25
+        },
+        "pinyin": [
+            "chu1",
+            "xun2"
         ]
     },
     "末药": {
