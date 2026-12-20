@@ -1,0 +1,379 @@
+{
+    "炎": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "攻击力随层数提升。在场 6 名不同干员时，战斗开始后每次攻击造成攻击力一定比例的随机元素损伤，全场敌人元素损伤恢复速度提升，受层数影响"
+    },
+    "萨尔贡": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "开启技能使所有萨尔贡干员攻速暂时提升，有上限，受层数影响。在场 6 名不同干员时，开技能在攻击范围制造流沙，迟钝敌人，每 5 秒造成法伤并束缚 1 秒。技能期间迟钝翻倍，每秒造成法伤"
+    },
+    "维多利亚": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {
+            "every": 25
+        },
+        "description": "携带装备者伤害随层数提升，每累积 25 层获得 1 件随机效果的维式重锤。在场 6 名不同干员时，每件装备提升攻击力，进阶装备额外提升"
+    },
+    "谢拉格": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {
+            "every": 100
+        },
+        "description": "提升伤害，对寒冷、冻结敌人额外提升，每累积 100 层获得 1 件谢拉格不融冰。在场 6 名不同干员时，每 25 秒吹过寒风使敌人寒冷，持续时间受层数影响"
+    },
+    "阿戈尔": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "生命值提升。战斗开始依次吞噬身前一格干员，造成 5000 物伤，获得其基础攻击力和阻挡数，叠加等于其等阶的盟约层数。优先由靠左、靠上的阿戈尔干员发起。在场 6 名不同干员时，前 3 名阿戈尔干员首次被击倒时立即复活"
+    },
+    "叙拉古": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "部署后暂时提升攻速，受层数影响。在场 6 名不同干员时，部署后等时长隐匿，隐匿中及结束后 10 秒内攻击时有 3% 概率造成真伤并恐惧 3 秒"
+    },
+    "卡西米尔": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "每次有干员部署时提升卡西米尔干员攻击力至战斗结束，上限受层数影响。在场 6 名不同干员时，地面干员被击倒时离场，召唤整备区最右侧卡西米尔干员，不改变当前盟约激活状态。开技能或部署后 30 秒内攻击附带攻击力 55% 的真伤"
+    },
+    "乌萨斯": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "攻击力、生命值提升，击倒其他单位叠加 2 层临时层数。在场 6 名不同干员时，部分伤害转为 10 秒生命流失，伤害来源被击倒后停止。阻挡期间对敌人持续造成法伤，击倒临时层数提升至 4 层"
+    },
+    "伊比利亚": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "干员或炼金单元造成伤害时附加持续法伤，最多 10 层，持续 10 秒。在场 6 名不同干员时，持续法伤翻倍，移速 -4%（最多 -80%）持续 10 秒，造成伤害时有概率弹射至周围敌人，造成攻击力 300% 的法伤"
+    },
+    "莱塔尼亚": {
+        "type": "core",
+        "ban_allowed": true,
+        "levels": [
+            3,
+            6
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "干员和召唤物攻击力提升，敌人被击倒时附近召唤“一个小节”，最多 10 个。在场 6 名不同干员时，有概率改召“一个乐部”，在场时提升莱塔尼亚干员攻速。召唤物上限 20 个，我方干员被击倒也召唤“一个小节”"
+    },
+    "精准": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "在场 3 名不同干员。攻击力提升，进阶后惠及精准及所有远程干员，攻击无视一定防御和法抗"
+    },
+    "迅捷": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {
+            "at": 40
+        },
+        "description": "达到 40 层。技能结束有概率立即回复 12 点技力，达标后全体干员技能结束时有相同概率额外回复 15 点技力"
+    },
+    "灵巧": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {
+            "at": 40
+        },
+        "description": "达到 40 层。提高灵巧及周围 4 格干员攻速，达标后范围改为灵巧干员周围 8 格"
+    },
+    "坚守": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "在场 3 名不同干员。全员生命提升。达标后非坚守干员所受伤害的 40% 由坚守干员均摊。坚守干员受伤时对来源造成法伤（每 0.2 秒至多一次）和 5 秒 40% 脆弱"
+    },
+    "助力": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {},
+        "description": "在场 3 名不同干员。全员防御提升、再部署时间减少，休整期结束时所有已激活盟约层数 +2，达标后改为 +4"
+    },
+    "远见": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field_and_reserve",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {
+            "every": 10,
+            "first": [
+                80,
+                150
+            ]
+        },
+        "description": "每 10 层、首次 80 / 150 层。整备区也计数。每 10 层获得 2 资金，首次 80 层时远见干员永久降价 1 资金，首次 150 层再降 1"
+    },
+    "奇迹": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field_and_reserve",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {
+            "first": [
+                100
+            ]
+        },
+        "description": "首次达到 100 层。整备区也计数。刷新调度中心有概率使下次刷新免费，达标后每次刷新至少出现一名等阶等于当前调度中心等级的干员"
+    },
+    "投资人": {
+        "type": "additional",
+        "ban_allowed": false,
+        "levels": [
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field_and_reserve",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {
+            "at": 100
+        },
+        "description": "达到 100 层。整备区也计数。干员“获得时”类特质每次触发 2 次，达标后触发 3 次"
+    },
+    "突袭": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {
+            "at": 50
+        },
+        "description": "达到 50 层。10 秒未攻击或技能就绪且范围内无敌人时，保留技力立即再部署至地面敌人周围，期间攻击力和生命值提升。达标后全员攻速 +50"
+    },
+    "不屈": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "在场 3 名不同干员。地面干员被击倒时有概率立即重新部署。达标后地面干员被击倒时全员技力 +5"
+    },
+    "调和": {
+        "type": "additional",
+        "ban_allowed": false,
+        "levels": [
+            1
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {},
+        "description": "场上核心盟约激活人数 +1。调和干员享受已激活的核心盟约效果。文本未说明无对应干员时的计数边界"
+    },
+    "协防干员": {
+        "type": "additional",
+        "ban_allowed": false,
+        "levels": [
+            2
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {},
+        "description": "伤害倍率取决于是否精锐。全员所受物理和法术伤害 -20%，协防干员伤害提升至 120%，精锐协防干员提升至 140%"
+    },
+    "独行": {
+        "type": "additional",
+        "ban_allowed": false,
+        "levels": [
+            1
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "exact",
+        "transferable": false,
+        "stacks": {},
+        "description": "恰好在场 1 名。独行干员攻击力和生命值 +60%，初始技力 +15。在场 2 名及以上独行干员时失效"
+    },
+    "绝技": {
+        "type": "additional",
+        "ban_allowed": false,
+        "levels": [
+            2,
+            5
+        ],
+        "count_target": "elite",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": false,
+        "stacks": {},
+        "description": "在场 5 名精锐。所有干员的精锐状态均可计数。2 名时精锐攻击力 +30%，5 名时精锐技力消耗 -30%"
+    },
+    "聚合": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "在场 3 名聚合干员。攻击范围内我方单位每秒按攻击力比例回复生命值与元素损伤。达标后范围内所有干员获得庇护，受层数影响。说明未写“不同”"
+    },
+    "奥术": {
+        "type": "additional",
+        "ban_allowed": true,
+        "levels": [
+            2,
+            3
+        ],
+        "count_target": "distinct_name",
+        "count_scope": "field",
+        "comparison": "at_least",
+        "transferable": true,
+        "stacks": {},
+        "description": "在场 3 名不同干员。造成伤害时额外附加一次法伤。达标后场上所有敌人每次受伤时法抗降低，上限受层数影响，奥术干员攻击范围内敌人的隐匿失效"
+    }
+}

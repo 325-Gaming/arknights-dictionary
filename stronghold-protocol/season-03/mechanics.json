@@ -1,0 +1,44 @@
+{
+    "max_tier_by_center": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "deployment": {
+        "default": 8,
+        "人事部文档": 9
+    },
+    "equipment_slots": 2,
+    "promotion_copies": 3,
+    "transfer": {
+        "item": "变形同构体",
+        "required": 1,
+        "per_other_compatible_item": 1,
+        "allows_banned": true,
+        "examples": {
+            "灵巧涡轮手套": "灵巧"
+        }
+    },
+    "core_bonus": {
+        "source": "调和",
+        "per_core": 1,
+        "simultaneous": true
+    },
+    "elite_same_name_stacks": null,
+    "special_units": {
+        "暴躁铁皮": {
+            "source": "森蚺策略开局",
+            "core_alliances": [],
+            "additional_alliances": [
+                "协防干员"
+            ],
+            "slots": {
+                "initial": 4,
+                "elite": 6
+            }
+        }
+    }
+}

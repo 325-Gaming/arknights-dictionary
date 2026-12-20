@@ -1,0 +1,13 @@
+{
+    "current": "season-03",
+    "seasons": {
+        "season-03": {
+            "version": 2,
+            "ready": true,
+            "ban_count": {
+                "core": 5,
+                "additional": 5
+            }
+        }
+    }
+}
